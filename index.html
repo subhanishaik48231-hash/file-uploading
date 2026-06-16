@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <title>File Upload</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <h2>Upload a File</h2>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+      <input type="file" name="myfile" />
+      <br /><br />
+      <button type="submit">Upload</button>
+    </form>
+  </body>
+</html>
